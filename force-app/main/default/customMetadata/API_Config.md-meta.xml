@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>API Configuration</label>
+    <protected>false</protected>
+    <records>
+        <fullName>API_Config</fullName>
+        <fields>
+            <name>Endpoint__c</name>
+            <value>https://api.example.com</value>
+        </fields>
+        <fields>
+            <name>Timeout__c</name>
+            <value>30000</value>
+        </fields>
+    </records>
+</CustomMetadata>

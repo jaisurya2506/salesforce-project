@@ -1,0 +1,8 @@
+&lt;apex:component&gt;
+    &lt;apex:pageBlockSection title="Account Information"&gt;
+        &lt;apex:outputField value="{!account.Name}"/&gt;
+        &lt;apex:outputField value="{!account.Phone}"/&gt;
+        &lt;apex:outputField value="{!account.Website}"/&gt;
+        &lt;apex:outputField value="{!account.Industry}"/&gt;
+    &lt;/apex:pageBlockSection&gt;
+&lt;/apex:component&gt;

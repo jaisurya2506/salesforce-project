@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Index xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fields>
+        <name>Name</name>
+    </fields>
+    <fields>
+        <name>Status</name>
+    </fields>
+    <label>Account Search Index</label>
+</Index>

@@ -1,0 +1,15 @@
+<template>
+    <lightning-card title="Invoice" icon-name="standard:invoice">
+        <div class="slds-m-around_medium">
+            <template if:true={invoice}>
+                <p><strong>Invoice Number:</strong> {invoice.InvoiceNumber__c}</p>
+                <p><strong>Amount:</strong> {invoice.Amount__c}</p>
+                <p><strong>Status:</strong> {invoice.Status__c}</p>
+            </template>
+            <lightning-button-group>
+                <lightning-button label="Print" onclick={handlePrint}></lightning-button>
+                <lightning-button label="Download PDF" onclick={handleDownloadPDF}></lightning-button>
+            </lightning-button-group>
+        </div>
+    </lightning-card>
+</template>

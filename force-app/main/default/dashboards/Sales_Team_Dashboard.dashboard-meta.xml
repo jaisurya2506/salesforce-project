@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Dashboard xmlns="http://soap.sforce.com/2006/04/metadata">
+    <dashboardCharts/>
+    <dashboardFilters/>
+    <dashboardGridLayout>
+        <numberOfColumns>3</numberOfColumns>
+        <rowHeight>300</rowHeight>
+    </dashboardGridLayout>
+    <dashboardType>SpecifiedUser</dashboardType>
+    <description>Sales team dashboard</description>
+    <isHeaderUnderlined>true</isHeaderUnderlined>
+    <isLeftAligned>false</isLeftAligned>
+    <isRightAligned>false</isRightAligned>
+    <runningUser>005xx000001Sv</runningUser>
+    <textColor>#000000</textColor>
+    <title>Sales Team Dashboard</title>
+</Dashboard>

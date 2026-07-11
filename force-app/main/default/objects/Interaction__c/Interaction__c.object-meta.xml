@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Interaction record for Agentforce</description>
+    <label>Interaction</label>
+    <pluralLabel>Interactions</pluralLabel>
+    <fields>
+        <fullName>InteractionType</fullName>
+        <type>Picklist</type>
+        <picklistValues>
+            <fullName>Chat</fullName>
+            <default>false</default>
+            <label>Chat</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Email</fullName>
+            <default>false</default>
+            <label>Email</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Phone</fullName>
+            <default>false</default>
+            <label>Phone</label>
+        </picklistValues>
+    </fields>
+    <fields>
+        <fullName>Status</fullName>
+        <type>Picklist</type>
+        <picklistValues>
+            <fullName>Open</fullName>
+            <default>true</default>
+            <label>Open</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>In Progress</fullName>
+            <default>false</default>
+            <label>In Progress</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Closed</fullName>
+            <default>false</default>
+            <label>Closed</label>
+        </picklistValues>
+    </fields>
+    <fields>
+        <fullName>AgentId</fullName>
+        <type>Lookup</type>
+        <referenceTo>User</referenceTo>
+    </fields>
+    <recordTypes>
+        <fullName>Standard</fullName>
+        <active>true</active>
+        <label>Standard</label>
+    </recordTypes>
+</CustomObject>

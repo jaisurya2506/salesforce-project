@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FieldSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Application details fields</description>
+    <displayedFields>
+        <field>ApplicationID__c</field>
+    </displayedFields>
+    <displayedFields>
+        <field>Program__c</field>
+    </displayedFields>
+    <displayedFields>
+        <field>Status__c</field>
+    </displayedFields>
+    <displayedFields>
+        <field>HighSchoolGPA__c</field>
+    </displayedFields>
+    <displayedFields>
+        <field>SAT_Score__c</field>
+    </displayedFields>
+    <label>Application Details</label>
+</FieldSet>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Student__c.FirstName__c</field>
+        <label>Student Name</label>
+    </columns>
+    <columns>
+        <field>AdmissionApplication__c.Program__c</field>
+        <label>Program</label>
+    </columns>
+    <columns>
+        <field>AdmissionApplication__c.Status__c</field>
+        <label>Status</label>
+    </columns>
+    <columns>
+        <field>AdmissionApplication__c.HighSchoolGPA__c</field>
+        <label>GPA</label>
+    </columns>
+    <description>Admission applications report</description>
+    <format>Tabular</format>
+    <name>Admission Applications Report</name>
+    <reportType>CustomEntity</reportType>
+    <scope>organization</scope>
+</Report>

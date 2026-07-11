@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PlatformEventChannelMember xmlns="http://soap.sforce.com/2006/04/metadata">
+    <eventChannel>Order_Updates__e</eventChannel>
+    <selectedEntity>
+        <isAllObjectFields>true</isAllObjectFields>
+        <isAllObjectRelations>true</isAllObjectRelations>
+        <entity>Order__c</entity>
+    </selectedEntity>
+</PlatformEventChannelMember>

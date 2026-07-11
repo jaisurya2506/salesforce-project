@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlexiPage xmlns="http://soap.sforce.com/2006/04/metadata">
+    <flexiPageType>RecordPage</flexiPageType>
+    <isExposed>false</isExposed>
+    <masterLabel>Account Record Page</masterLabel>
+    <pageRegions>
+        <itemInstances>
+            <componentInstance>
+                <componentInstanceProperties>
+                    <name>entityApiName</name>
+                    <value>Account</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>relatedListApiName</name>
+                    <value>Contacts</value>
+                </componentInstanceProperties>
+                <componentName>force:relatedListSingleContainer</componentName>
+                <identifier>force_relatedListSingleContainer</identifier>
+            </componentInstance>
+        </itemInstances>
+        <mode>Replace</mode>
+        <name>Facet-469c9db4-6676-4af3-b1d6-83f3da2c3f88</name>
+        <type>Facet</type>
+    </pageRegions>
+    <pageRegions>
+        <itemInstances>
+            <componentInstance>
+                <componentInstanceProperties>
+                    <name>numFields</name>
+                    <value>2</value>
+                </componentInstanceProperties>
+                <componentName>force:detailPanel</componentName>
+                <identifier>force_detailPanel</identifier>
+            </componentInstance>
+        </itemInstances>
+        <mode>Replace</mode>
+        <name>main</name>
+        <type>Region</type>
+    </pageRegions>
+    <template>
+        <name>flexipage_lwr_record_template</name>
+    </template>
+</FlexiPage>

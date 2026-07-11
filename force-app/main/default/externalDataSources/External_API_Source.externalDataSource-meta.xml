@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExternalDataSource xmlns="http://soap.sforce.com/2006/04/metadata">
+    <authProvider>Named_Credential__c</authProvider>
+    <description>External data source for API integration</description>
+    <endpoint>https://external-api.example.com</endpoint>
+    <isActive>true</isActive>
+    <label>External API Source</label>
+    <principalType>Anonymous</principalType>
+    <protocol>HTTPS</protocol>
+    <repository>
+        <bulkDelete>true</bulkDelete>
+        <bulkFetch>true</bulkFetch>
+        <bulkInsert>true</bulkInsert>
+        <bulkUpdate>true</bulkInsert>
+        <delete>true</delete>
+        <fetch>true</fetch>
+        <insert>true</insert>
+        <notifyOnError>false</notifyOnError>
+        <update>true</update>
+        <upsert>true</upsert>
+    </repository>
+    <validateResponse>true</validateResponse>
+</ExternalDataSource>

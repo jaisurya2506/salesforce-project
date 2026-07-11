@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Validates that Account Industry is selected</description>
+    <errorConditionFormula>ISBLANK(Industry)</errorConditionFormula>
+    <errorDisplayField>Industry</errorDisplayField>
+    <errorMessage>Industry field is required for all accounts.</errorMessage>
+    <fullName>Account_Industry_Required</fullName>
+</ValidationRule>

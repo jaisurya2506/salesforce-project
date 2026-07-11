@@ -1,0 +1,26 @@
+<template>
+    <lightning-card title="Chat" icon-name="utility:chat">
+        <div class="slds-box slds-m-around_medium" style="height: 400px; overflow-y: auto;">
+            <template for:each={messages} for:item="msg">
+                <div key={msg.timestamp} class="slds-m-bottom_small">
+                    <p>{msg.text}</p>
+                    <small>{msg.timestamp}</small>
+                </div>
+            </template>
+        </div>
+        <div class="slds-m-around_medium">
+            <input 
+                type="text" 
+                value={inputMessage}
+                onchange={handleInputChange}
+                placeholder="Type message..."
+                class="slds-input"/>
+            <lightning-button 
+                label="Send"
+                onclick={handleMessageSend}
+                variant="brand"
+                class="slds-m-top_small">
+            </lightning-button>
+        </div>
+    </lightning-card>
+</template>

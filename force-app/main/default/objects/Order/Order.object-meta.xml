@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionOverrides>
+        <actionName>New</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <fields>
+        <fullName>OrderNumber</fullName>
+        <type>Text</type>
+        <length>255</length>
+        <required>true</required>
+    </fields>
+    <fields>
+        <fullName>Amount</fullName>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+    </fields>
+    <fields>
+        <fullName>Status</fullName>
+        <type>Picklist</type>
+        <required>true</required>
+    </fields>
+    <fields>
+        <fullName>OrderDate</fullName>
+        <type>Date</type>
+    </fields>
+    <recordTypes>
+        <fullName>Standard</fullName>
+        <active>true</active>
+        <label>Standard</label>
+    </recordTypes>
+</CustomObject>

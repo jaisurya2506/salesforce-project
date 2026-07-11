@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCategoryGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <dataCategory>
+        <dataCategory>
+            <label>Installation</label>
+            <name>Installation</name>
+        </dataCategory>
+        <dataCategory>
+            <label>Configuration</label>
+            <name>Configuration</name>
+        </dataCategory>
+        <label>Technical</label>
+        <name>Technical</name>
+    </dataCategory>
+    <dataCategory>
+        <label>Sales</label>
+        <name>Sales</name>
+    </dataCategory>
+    <label>Knowledge Articles</label>
+    <name>KB_Articles</name>
+</DataCategoryGroup>

@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Sales Pipeline" icon-name="standard:opportunity">
+        <div class="slds-m-around_medium">
+            <p><strong>Total Pipeline Value:</strong> ${totalAmount}</p>
+            <template for:each={pipelineData} for:item="stage">
+                <div key={stage.id} class="slds-box slds-m-bottom_small">
+                    <p><strong>{stage.name}</strong>: {stage.count} opportunities | ${stage.value}</p>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

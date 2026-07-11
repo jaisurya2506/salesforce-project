@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>AI evaluation and scoring</description>
+    <label>AI Evaluation</label>
+    <pluralLabel>AI Evaluations</pluralLabel>
+    <fields>
+        <fullName>ApplicationID__c</fullName>
+        <type>Lookup</type>
+        <referenceTo>AdmissionApplication__c</referenceTo>
+        <required>true</required>
+    </fields>
+    <fields>
+        <fullName>AIScore__c</fullName>
+        <type>Number</type>
+        <precision>3</precision>
+        <scale>2</scale>
+    </fields>
+    <fields>
+        <fullName>EssayQualityScore__c</fullName>
+        <type>Number</type>
+        <precision>3</precision>
+        <scale>2</scale>
+    </fields>
+    <fields>
+        <fullName>AcademicStrengthScore__c</fullName>
+        <type>Number</type>
+        <precision>3</precision>
+        <scale>2</scale>
+    </fields>
+    <fields>
+        <fullName>ExtracurricularScore__c</fullName>
+        <type>Number</type>
+        <precision>3</precision>
+        <scale>2</scale>
+    </fields>
+    <fields>
+        <fullName>Recommendation__c</fullName>
+        <type>Picklist</type>
+        <picklistValues>
+            <fullName>Strong Accept</fullName>
+            <default>false</default>
+            <label>Strong Accept</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Accept</fullName>
+            <default>false</default>
+            <label>Accept</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Maybe</fullName>
+            <default>false</default>
+            <label>Maybe</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Reject</fullName>
+            <default>false</default>
+            <label>Reject</label>
+        </picklistValues>
+    </fields>
+    <fields>
+        <fullName>EvaluationDate__c</fullName>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>Notes__c</fullName>
+        <type>TextArea</type>
+    </fields>
+    <recordTypes>
+        <fullName>Standard</fullName>
+        <active>true</active>
+        <label>Standard</label>
+    </recordTypes>
+</CustomObject>

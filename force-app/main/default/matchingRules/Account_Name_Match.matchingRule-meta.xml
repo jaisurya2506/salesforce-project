@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MatchingRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Matches accounts by name</description>
+    <label>Account Name Match</label>
+    <matchingRuleItems>
+        <fieldName>Name</fieldName>
+        <matchingMethod>Exact</matchingMethod>
+    </matchingRuleItems>
+    <ruleStatus>Active</ruleStatus>
+</MatchingRule>

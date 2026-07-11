@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FieldSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Fields for order information</description>
+    <displayedFields>
+        <field>OrderNumber</field>
+    </displayedFields>
+    <displayedFields>
+        <field>Amount</field>
+    </displayedFields>
+    <displayedFields>
+        <field>Status</field>
+    </displayedFields>
+    <label>Order Information</label>
+</FieldSet>

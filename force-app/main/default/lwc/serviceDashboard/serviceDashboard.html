@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Service Dashboard" icon-name="standard:service">
+        <div class="slds-grid slds-wrap slds-m-around_medium">
+            <div class="slds-col slds-size_1-of-3">
+                <lightning-card title="Open Cases">
+                    <p class="slds-text-heading_large">{metrics.openCases}</p>
+                </lightning-card>
+            </div>
+            <div class="slds-col slds-size_1-of-3">
+                <lightning-card title="Avg Resolution Time">
+                    <p class="slds-text-heading_large">{metrics.avgResolutionTime}h</p>
+                </lightning-card>
+            </div>
+            <div class="slds-col slds-size_1-of-3">
+                <lightning-card title="Satisfaction Rate">
+                    <p class="slds-text-heading_large">{metrics.satisfactionRate}%</p>
+                </lightning-card>
+            </div>
+        </div>
+    </lightning-card>
+</template>

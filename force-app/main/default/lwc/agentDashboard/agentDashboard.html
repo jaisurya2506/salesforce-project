@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Agent Dashboard" icon-name="standard:service_resource">
+        <div class="slds-grid slds-wrap">
+            <div class="slds-col slds-size_1-of-3">
+                <lightning-card title="Active Chats">
+                    <p class="slds-text-heading_large">{agentStats.activeChats}</p>
+                </lightning-card>
+            </div>
+            <div class="slds-col slds-size_1-of-3">
+                <lightning-card title="Available Agents">
+                    <p class="slds-text-heading_large">{agentStats.availableAgents}</p>
+                </lightning-card>
+            </div>
+            <div class="slds-col slds-size_1-of-3">
+                <lightning-card title="Avg Handle Time">
+                    <p class="slds-text-heading_large">{agentStats.averageHandleTime}</p>
+                </lightning-card>
+            </div>
+        </div>
+    </lightning-card>
+</template>

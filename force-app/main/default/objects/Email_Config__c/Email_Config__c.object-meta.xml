@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomSetting xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customSettingType>List</customSettingType>
+    <description>Email configuration settings</description>
+    <fields>
+        <fullName>SMTP_Server__c</fullName>
+        <externalId>false</externalId>
+        <label>SMTP Server</label>
+        <length>255</length>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>Email_From__c</fullName>
+        <externalId>false</externalId>
+        <label>Email From</label>
+        <length>255</length>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>Is_Enabled__c</fullName>
+        <defaultValue>false</defaultValue>
+        <externalId>false</externalId>
+        <label>Is Enabled</label>
+        <type>Checkbox</type>
+    </fields>
+    <label>Email Config</label>
+    <visibility>Public</visibility>
+</CustomSetting>

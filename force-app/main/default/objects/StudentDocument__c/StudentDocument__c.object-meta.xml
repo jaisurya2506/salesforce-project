@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Document management for students</description>
+    <label>Student Document</label>
+    <pluralLabel>Student Documents</pluralLabel>
+    <fields>
+        <fullName>StudentID__c</fullName>
+        <type>Lookup</type>
+        <referenceTo>Student__c</referenceTo>
+        <required>true</required>
+    </fields>
+    <fields>
+        <fullName>DocumentType__c</fullName>
+        <type>Picklist</type>
+        <picklistValues>
+            <fullName>Transcript</fullName>
+            <default>false</default>
+            <label>Transcript</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Essay</fullName>
+            <default>false</default>
+            <label>Essay</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Recommendation Letter</fullName>
+            <default>false</default>
+            <label>Recommendation Letter</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>ID Copy</fullName>
+            <default>false</default>
+            <label>ID Copy</label>
+        </picklistValues>
+    </fields>
+    <fields>
+        <fullName>UploadDate__c</fullName>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>Status__c</fullName>
+        <type>Picklist</type>
+        <picklistValues>
+            <fullName>Pending</fullName>
+            <default>true</default>
+            <label>Pending</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Verified</fullName>
+            <default>false</default>
+            <label>Verified</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Rejected</fullName>
+            <default>false</default>
+            <label>Rejected</label>
+        </picklistValues>
+    </fields>
+    <recordTypes>
+        <fullName>Standard</fullName>
+        <active>true</active>
+        <label>Standard</label>
+    </recordTypes>
+</CustomObject>

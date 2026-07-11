@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AIEvaluation__c.AIScore__c</field>
+        <label>AI Score</label>
+    </columns>
+    <columns>
+        <field>AIEvaluation__c.Recommendation__c</field>
+        <label>Recommendation</label>
+    </columns>
+    <columns>
+        <field>AIEvaluation__c.EvaluationDate__c</field>
+        <label>Evaluation Date</label>
+    </columns>
+    <description>AI evaluation scores report</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <field>AIEvaluation__c.Recommendation__c</field>
+        <label>Recommendation</label>
+    </groupingsDown>
+    <name>AI Evaluation Report</name>
+    <reportType>CustomEntity</reportType>
+    <scope>organization</scope>
+</Report>

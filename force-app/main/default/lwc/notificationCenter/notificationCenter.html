@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Notifications" icon-name="utility:notification">
+        <div class="slds-m-around_medium">
+            <p class="slds-text-heading_small">Unread: {unreadCount}</p>
+            <template for:each={notifications} for:item="notif">
+                <div key={notif.id} class="slds-box slds-m-bottom_small">
+                    <p><strong>{notif.subject}</strong></p>
+                    <p>{notif.message}</p>
+                    <small>{notif.timestamp}</small>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

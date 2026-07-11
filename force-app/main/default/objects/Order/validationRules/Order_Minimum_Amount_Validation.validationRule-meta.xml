@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Validates minimum order amount</description>
+    <errorConditionFormula>Amount &lt; 100</errorConditionFormula>
+    <errorDisplayField>Amount</errorDisplayField>
+    <errorMessage>Order amount must be at least $100</errorMessage>
+    <fullName>Order_Minimum_Amount_Validation</fullName>
+</ValidationRule>

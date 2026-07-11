@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Knowledge Article for internal use</description>
+    <label>KB Article</label>
+    <pluralLabel>KB Articles</pluralLabel>
+    <fields>
+        <fullName>Title</fullName>
+        <type>Text</type>
+        <length>255</length>
+        <required>true</required>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>Content</fullName>
+        <type>TextArea</type>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>Category</fullName>
+        <type>Picklist</type>
+    </fields>
+    <fields>
+        <fullName>Status</fullName>
+        <type>Picklist</type>
+    </fields>
+    <recordTypes>
+        <fullName>Standard</fullName>
+        <active>true</active>
+        <label>Standard</label>
+    </recordTypes>
+</CustomObject>

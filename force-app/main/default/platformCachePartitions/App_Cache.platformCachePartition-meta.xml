@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PlatformCachePartition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Application cache partition</description>
+    <isDefaultPartition>false</isDefaultPartition>
+    <label>App Cache</label>
+    <orgSizeQuotaPercentage>1</orgSizeQuotaPercentage>
+    <sessionSizeQuotaPercentage>5</sessionSizeQuotaPercentage>
+</PlatformCachePartition>

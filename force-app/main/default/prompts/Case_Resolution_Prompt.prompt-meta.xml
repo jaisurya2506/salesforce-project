@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PromptAdmin xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>Case Resolution Prompt</masterLabel>
+    <promptType>ContextualHelp</promptType>
+    <targetEntityTypes>
+        <name>Case</name>
+    </targetEntityTypes>
+</PromptAdmin>

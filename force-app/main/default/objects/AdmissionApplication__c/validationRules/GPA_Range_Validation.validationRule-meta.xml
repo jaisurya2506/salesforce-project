@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>GPA must be between 0 and 4.0</description>
+    <errorConditionFormula>OR(HighSchoolGPA__c &lt; 0, HighSchoolGPA__c &gt; 4.0)</errorConditionFormula>
+    <errorDisplayField>HighSchoolGPA__c</errorDisplayField>
+    <errorMessage>GPA must be between 0.0 and 4.0</errorMessage>
+    <fullName>GPA_Range_Validation</fullName>
+</ValidationRule>

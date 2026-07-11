@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <label>Low</label>
+        <value>Low</value>
+    </customValue>
+    <customValue>
+        <label>Medium</label>
+        <value>Medium</value>
+    </customValue>
+    <customValue>
+        <label>High</label>
+        <value>High</value>
+    </customValue>
+    <customValue>
+        <label>Urgent</label>
+        <value>Urgent</value>
+    </customValue>
+    <description>Global priority values</description>
+    <masterLabel>Priority</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

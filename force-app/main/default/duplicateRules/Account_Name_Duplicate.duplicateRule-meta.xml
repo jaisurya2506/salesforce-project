@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DuplicateRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionOnInsert>Block</actionOnInsert>
+    <actionOnUpdate>Block</actionOnUpdate>
+    <alertText>A duplicate account has been found</alertText>
+    <description>Detects duplicate accounts by name</description>
+    <duplicateRuleFilter>
+        <duplicateRuleFilterItems>
+            <field>Name</field>
+            <operation>Match</operation>
+        </duplicateRuleFilterItems>
+    </duplicateRuleFilter>
+    <duplicateRuleMatchRules>
+        <matchRuleSObjectType>Account</matchRuleSObjectType>
+        <matchingRule>Account_Name_Match</matchingRule>
+        <objectMapping>
+            <inputObject>Account</inputObject>
+            <outputObject>Account</outputObject>
+        </objectMapping>
+    </duplicateRuleMatchRules>
+    <isActive>true</isActive>
+    <masterLabel>Account Name Duplicate</masterLabel>
+    <matchingRuleDetail>
+        <matchingRules>Account_Name_Match</matchingRules>
+        <name>Account</name>
+    </matchingRuleDetail>
+    <objectName>Account</objectName>
+    <securityOption>EnforceNewAndUpdate</securityOption>
+</DuplicateRule>

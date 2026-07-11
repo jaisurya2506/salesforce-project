@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Service ticket custom object</description>
+    <label>Service Ticket</label>
+    <pluralLabel>Service Tickets</pluralLabel>
+    <fields>
+        <fullName>TicketNumber__c</fullName>
+        <type>Text</type>
+        <length>255</length>
+        <required>true</required>
+    </fields>
+    <fields>
+        <fullName>Description__c</fullName>
+        <type>TextArea</type>
+    </fields>
+    <fields>
+        <fullName>Priority__c</fullName>
+        <type>Picklist</type>
+    </fields>
+    <fields>
+        <fullName>Status__c</fullName>
+        <type>Picklist</type>
+    </fields>
+    <fields>
+        <fullName>AssignedAgent__c</fullName>
+        <type>Lookup</type>
+        <referenceTo>User</referenceTo>
+    </fields>
+    <recordTypes>
+        <fullName>Standard</fullName>
+        <active>true</active>
+        <label>Standard</label>
+    </recordTypes>
+</CustomObject>

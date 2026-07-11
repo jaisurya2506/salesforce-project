@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ContentAsset xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Company Logo</label>
+    <language>en</language>
+    <versions>
+        <versionData>Content data goes here</versionData>
+        <versionNumber>1</versionNumber>
+    </versions>
+</ContentAsset>

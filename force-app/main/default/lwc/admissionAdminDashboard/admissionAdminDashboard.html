@@ -1,0 +1,41 @@
+<template>
+    <lightning-card title="Admission Dashboard" icon-name="standard:dashboard">
+        <div class="slds-m-around_medium">
+            <div class="slds-grid slds-wrap">
+                <div class="slds-col slds-size_1-of-4 slds-m-bottom_medium">
+                    <lightning-card title="Total Applications">
+                        <div class="slds-m-around_medium">
+                            <p class="slds-text-heading_large">{stats.totalApplications}</p>
+                        </div>
+                    </lightning-card>
+                </div>
+                <div class="slds-col slds-size_1-of-4 slds-m-bottom_medium">
+                    <lightning-card title="Accepted">
+                        <div class="slds-m-around_medium">
+                            <p class="slds-text-heading_large slds-text-color_success">{stats.accepted}</p>
+                        </div>
+                    </lightning-card>
+                </div>
+                <div class="slds-col slds-size_1-of-4 slds-m-bottom_medium">
+                    <lightning-card title="Rejected">
+                        <div class="slds-m-around_medium">
+                            <p class="slds-text-heading_large slds-text-color_error">{stats.rejected}</p>
+                        </div>
+                    </lightning-card>
+                </div>
+                <div class="slds-col slds-size_1-of-4 slds-m-bottom_medium">
+                    <lightning-card title="Under Review">
+                        <div class="slds-m-around_medium">
+                            <p class="slds-text-heading_large slds-text-color_warning">{stats.underReview}</p>
+                        </div>
+                    </lightning-card>
+                </div>
+            </div>
+            
+            <div class="slds-box slds-m-top_medium">
+                <p class="slds-m-bottom_small"><strong>Acceptance Rate:</strong></p>
+                <p class="slds-text-heading_small">{stats.acceptanceRate}%</p>
+            </div>
+        </div>
+    </lightning-card>
+</template>

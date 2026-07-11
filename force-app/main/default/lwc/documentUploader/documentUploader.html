@@ -1,0 +1,33 @@
+<template>
+    <lightning-card title="Document Upload" icon-name="standard:file">
+        <div class="slds-m-around_medium">
+            <p class="slds-m-bottom_medium">Upload required documents for your admission application.</p>
+            
+            <lightning-combobox
+                label="Document Type"
+                value={selectedDocType}
+                options={documentTypes}
+                onchange={handleDocTypeChange}
+                class="slds-m-bottom_medium">
+            </lightning-combobox>
+            
+            <lightning-file-upload
+                label="Upload Document"
+                accept=".pdf,.doc,.docx,.jpg,.png"
+                onuploadfinished={handleFileUpload}
+                class="slds-m-bottom_medium">
+            </lightning-file-upload>
+            
+            <div class="slds-box slds-m-top_medium">
+                <p class="slds-text-heading_small slds-m-bottom_medium">Uploaded Documents</p>
+                <template for:each={uploadedDocuments} for:item="doc">
+                    <div key={doc.id} class="slds-box slds-m-bottom_small">
+                        <p><strong>{doc.type}</strong></p>
+                        <p class="slds-text-body_small">Uploaded: {doc.uploadDate}</p>
+                        <p class="slds-text-body_small">Status: {doc.status}</p>
+                    </div>
+                </template>
+            </div>
+        </div>
+    </lightning-card>
+</template>

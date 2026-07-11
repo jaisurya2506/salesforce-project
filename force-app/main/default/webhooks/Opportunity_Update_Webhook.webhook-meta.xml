@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Webhook xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Webhook for opportunity updates</description>
+    <enabled>true</enabled>
+    <eventType>Opportunity_Updated</eventType>
+    <url>https://example.com/webhooks/opportunities</url>
+</Webhook>

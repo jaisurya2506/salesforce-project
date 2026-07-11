@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>OPPORTUNITY.NAME</field>
+        <label>Opportunity Name</label>
+    </columns>
+    <columns>
+        <field>OPPORTUNITY.AMOUNT</field>
+        <label>Amount</label>
+    </columns>
+    <columns>
+        <field>OPPORTUNITY.STAGENAME</field>
+        <label>Stage</label>
+    </columns>
+    <description>Win loss analysis report</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <field>OPPORTUNITY.ISWON</field>
+        <label>Won/Lost</label>
+    </groupingsDown>
+    <name>Win Loss Analysis</name>
+    <reportType>OpportunityList</reportType>
+    <scope>organization</scope>
+</Report>

@@ -1,0 +1,25 @@
+<template>
+    <lightning-card title="Knowledge Search" icon-name="standard:knowledge">
+        <div class="slds-m-around_medium">
+            <lightning-input
+                type="search"
+                label="Search Articles"
+                value={searchTerm}
+                onchange={handleSearchChange}
+                placeholder="Search...">
+            </lightning-input>
+            <lightning-button
+                label="Search"
+                onclick={handleSearch}
+                variant="brand"
+                class="slds-m-top_small">
+            </lightning-button>
+        </div>
+        <template for:each={searchResults} for:item="result">
+            <div key={result.Id} class="slds-m-around_medium">
+                <p><strong>{result.Title}</strong></p>
+                <p>{result.Content}</p>
+            </div>
+        </template>
+    </lightning-card>
+</template>

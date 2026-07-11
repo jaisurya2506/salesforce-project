@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Form Builder">
+        <div class="slds-m-around_medium">
+            <template for:each={formFields} for:item="field">
+                <lightning-input
+                    key={field.id}
+                    name={field.name}
+                    label={field.label}
+                    type={field.type}
+                    onchange={handleInputChange}>
+                </lightning-input>
+            </template>
+            <lightning-button
+                label="Submit"
+                onclick={handleSubmit}
+                variant="brand"
+                class="slds-m-top_medium">
+            </lightning-button>
+        </div>
+    </lightning-card>
+</template>

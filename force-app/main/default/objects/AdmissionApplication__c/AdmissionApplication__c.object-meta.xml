@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Student admission application</description>
+    <label>Admission Application</label>
+    <pluralLabel>Admission Applications</pluralLabel>
+    <fields>
+        <fullName>ApplicationID__c</fullName>
+        <type>Text</type>
+        <length>20</length>
+        <required>true</required>
+    </fields>
+    <fields>
+        <fullName>StudentID__c</fullName>
+        <type>Lookup</type>
+        <referenceTo>Student__c</referenceTo>
+        <required>true</required>
+    </fields>
+    <fields>
+        <fullName>Program__c</fullName>
+        <type>Picklist</type>
+        <picklistValues>
+            <fullName>Computer Science</fullName>
+            <default>false</default>
+            <label>Computer Science</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Engineering</fullName>
+            <default>false</default>
+            <label>Engineering</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Business</fullName>
+            <default>false</default>
+            <label>Business</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Arts</fullName>
+            <default>false</default>
+            <label>Arts</label>
+        </picklistValues>
+    </fields>
+    <fields>
+        <fullName>Status__c</fullName>
+        <type>Picklist</type>
+        <picklistValues>
+            <fullName>Draft</fullName>
+            <default>true</default>
+            <label>Draft</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Submitted</fullName>
+            <default>false</default>
+            <label>Submitted</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Under Review</fullName>
+            <default>false</default>
+            <label>Under Review</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Accepted</fullName>
+            <default>false</default>
+            <label>Accepted</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Rejected</fullName>
+            <default>false</default>
+            <label>Rejected</label>
+        </picklistValues>
+    </fields>
+    <fields>
+        <fullName>HighSchoolGPA__c</fullName>
+        <type>Number</type>
+        <precision>3</precision>
+        <scale>2</scale>
+    </fields>
+    <fields>
+        <fullName>SAT_Score__c</fullName>
+        <type>Number</type>
+        <precision>4</precision>
+        <scale>0</scale>
+    </fields>
+    <fields>
+        <fullName>ApplicationDate__c</fullName>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>EssaySubmitted__c</fullName>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+    </fields>
+    <fields>
+        <fullName>DocumentsSubmitted__c</fullName>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+    </fields>
+    <recordTypes>
+        <fullName>Standard</fullName>
+        <active>true</active>
+        <label>Standard</label>
+    </recordTypes>
+</CustomObject>

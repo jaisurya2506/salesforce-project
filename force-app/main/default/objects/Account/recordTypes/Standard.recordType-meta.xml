@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Standard record type for accounts</description>
+    <label>Standard</label>
+    <picklistValues>
+        <picklist>Industry</picklist>
+        <values>
+            <fullName>Technology</fullName>
+            <default>false</default>
+            <label>Technology</label>
+        </values>
+        <values>
+            <fullName>Finance</fullName>
+            <default>false</default>
+            <label>Finance</label>
+        </values>
+        <values>
+            <fullName>Healthcare</fullName>
+            <default>false</default>
+            <label>Healthcare</label>
+        </values>
+    </picklistValues>
+</RecordType>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingOwnerRules>
+        <accessLevel>Edit</accessLevel>
+        <description>Share accounts with finance team</description>
+        <label>Finance Team Sharing</label>
+        <sharedFrom>Queue</sharedFrom>
+        <sharedTo>
+            <group>Finance_Team</group>
+        </sharedTo>
+    </sharingOwnerRules>
+</SharingRules>

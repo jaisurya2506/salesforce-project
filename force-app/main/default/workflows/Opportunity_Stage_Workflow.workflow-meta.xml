@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WorkflowRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Opportunity stage workflow</description>
+    <triggerType>onAllChanges</triggerType>
+    <workflowTimeTriggers/>
+    <workflowActions/>
+</WorkflowRule>

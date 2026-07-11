@@ -1,0 +1,26 @@
+<template>
+    <lightning-card title="Sales Analytics" icon-name="standard:analytics">
+        <div class="slds-grid slds-wrap slds-m-around_medium">
+            <div class="slds-col slds-size_1-of-2">
+                <lightning-card title="Total Revenue">
+                    <p class="slds-text-heading_large">${metrics.totalRevenue}</p>
+                </lightning-card>
+            </div>
+            <div class="slds-col slds-size_1-of-2">
+                <lightning-card title="Active Accounts">
+                    <p class="slds-text-heading_large">{metrics.activeAccounts}</p>
+                </lightning-card>
+            </div>
+            <div class="slds-col slds-size_1-of-2">
+                <lightning-card title="Closed Deals">
+                    <p class="slds-text-heading_large">{metrics.closedDeals}</p>
+                </lightning-card>
+            </div>
+            <div class="slds-col slds-size_1-of-2">
+                <lightning-card title="Conversion Rate">
+                    <p class="slds-text-heading_large">{metrics.conversionRate}%</p>
+                </lightning-card>
+            </div>
+        </div>
+    </lightning-card>
+</template>

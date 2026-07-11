@@ -1,0 +1,8 @@
+&lt;apex:component&gt;
+    &lt;apex:pageBlockSection title="Contact Information"&gt;
+        &lt;apex:outputField value="{!contact.FirstName}"/&gt;
+        &lt;apex:outputField value="{!contact.LastName}"/&gt;
+        &lt;apex:outputField value="{!contact.Email}"/&gt;
+        &lt;apex:outputField value="{!contact.Phone}"/&gt;
+    &lt;/apex:pageBlockSection&gt;
+&lt;/apex:component&gt;

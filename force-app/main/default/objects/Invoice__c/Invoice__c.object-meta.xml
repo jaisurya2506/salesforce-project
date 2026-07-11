@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Invoice custom object</description>
+    <label>Invoice</label>
+    <pluralLabel>Invoices</pluralLabel>
+    <fields>
+        <fullName>InvoiceNumber__c</fullName>
+        <type>Text</type>
+        <length>255</length>
+        <required>true</required>
+    </fields>
+    <fields>
+        <fullName>Amount__c</fullName>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+    </fields>
+    <fields>
+        <fullName>Status__c</fullName>
+        <type>Picklist</type>
+        <picklistValues>
+            <fullName>Draft</fullName>
+            <default>true</default>
+            <label>Draft</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Sent</fullName>
+            <default>false</default>
+            <label>Sent</label>
+        </picklistValues>
+        <picklistValues>
+            <fullName>Paid</fullName>
+            <default>false</default>
+            <label>Paid</label>
+        </picklistValues>
+    </fields>
+    <fields>
+        <fullName>AccountId__c</fullName>
+        <type>Lookup</type>
+        <referenceTo>Account</referenceTo>
+    </fields>
+    <recordTypes>
+        <fullName>Standard</fullName>
+        <active>true</active>
+        <label>Standard</label>
+    </recordTypes>
+</CustomObject>

@@ -1,0 +1,48 @@
+<template>
+    <lightning-card title="AI Evaluation" icon-name="utility:einstein">
+        <template if:true={isLoading}>
+            <div class="slds-m-around_medium">
+                <lightning-spinner></lightning-spinner>
+            </div>
+        </template>
+        <template if:false={isLoading}>
+            <template if:true={evaluation}>
+                <div class="slds-m-around_medium">
+                    <div class="slds-grid slds-wrap">
+                        <div class="slds-col slds-size_1-of-3 slds-m-bottom_medium">
+                            <lightning-card title="Overall Score">
+                                <div class="slds-m-around_medium">
+                                    <p class="slds-text-heading_large">{evaluation.aiScore}</p>
+                                </div>
+                            </lightning-card>
+                        </div>
+                        <div class="slds-col slds-size_1-of-3 slds-m-bottom_medium">
+                            <lightning-card title="Academic Score">
+                                <div class="slds-m-around_medium">
+                                    <p class="slds-text-heading_large">{evaluation.academicScore}</p>
+                                </div>
+                            </lightning-card>
+                        </div>
+                        <div class="slds-col slds-size_1-of-3 slds-m-bottom_medium">
+                            <lightning-card title="Essay Quality">
+                                <div class="slds-m-around_medium">
+                                    <p class="slds-text-heading_large">{evaluation.essayScore}</p>
+                                </div>
+                            </lightning-card>
+                        </div>
+                    </div>
+                    
+                    <div class="slds-box slds-m-top_medium">
+                        <p class="slds-m-bottom_small"><strong>AI Recommendation:</strong></p>
+                        <p class={getRecommendationClass}>{evaluation.recommendation}</p>
+                    </div>
+                    
+                    <div class="slds-box slds-m-top_medium">
+                        <p class="slds-m-bottom_small"><strong>Analysis Notes:</strong></p>
+                        <p>{evaluation.notes}</p>
+                    </div>
+                </div>
+            </template>
+        </template>
+    </lightning-card>
+</template>

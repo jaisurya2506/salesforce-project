@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Order Management" icon-name="standard:orders">
+        <template if:true={isLoading}>
+            <lightning-spinner></lightning-spinner>
+        </template>
+        <template if:false={isLoading}>
+            <lightning-datatable
+                key-field="Id"
+                data={orders}
+                columns={columns}>
+            </lightning-datatable>
+        </template>
+    </lightning-card>
+</template>

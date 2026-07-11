@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Dashboard xmlns="http://soap.sforce.com/2006/04/metadata">
+    <dashboardCharts/>
+    <dashboardFilters/>
+    <dashboardGridLayout>
+        <numberOfColumns>3</numberOfColumns>
+        <rowHeight>300</rowHeight>
+    </dashboardGridLayout>
+    <dashboardType>SpecifiedUser</dashboardType>
+    <description>Student admission dashboard</description>
+    <isHeaderUnderlined>true</isHeaderUnderlined>
+    <title>Admission Dashboard</title>
+</Dashboard>

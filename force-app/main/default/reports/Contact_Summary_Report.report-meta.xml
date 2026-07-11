@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>CONTACT.FIRST_NAME</field>
+        <label>First Name</label>
+    </columns>
+    <columns>
+        <field>CONTACT.LAST_NAME</field>
+        <label>Last Name</label>
+    </columns>
+    <columns>
+        <field>CONTACT.EMAIL</field>
+        <label>Email</label>
+    </columns>
+    <description>Contact summary report</description>
+    <format>Summary</format>
+    <name>Contact Summary Report</name>
+    <reportType>ContactList</reportType>
+    <scope>organization</scope>
+</Report>
